@@ -1,0 +1,19 @@
+# ── Node.js ──
+node_modules/
+npm-debug.log*
+yarn-error.log
+
+# ── Environment variables (contains secrets — never upload) ──
+.env
+
+# ── Uploaded files (too large for GitHub) ──
+uploads/
+
+# ── OS junk ──
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ── Editor ──
+.vscode/
+.idea/
